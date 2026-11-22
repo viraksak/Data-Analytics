@@ -46,7 +46,15 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
   - `datasets/README.md`: Data dictionary and instructions for downloading full Divvy tripdata archives.
   - `images/`: High-resolution charts (ride counts, average ride length, hourly/weekly/monthly usage, bike types, and top stations).
 
-### 5. [glossaries](./glossaries)
+### 5. [05_Netflix_Movies_and_TV_Shows_EDA](./05_Netflix_Movies_and_TV_Shows_EDA)
+- **Description:** Comprehensive Exploratory Data Analysis (EDA) of Netflix's content catalog, analyzing content type distribution (Movies vs. TV Shows), catalog growth across years, top content-producing countries, genres, and interactive geospatial mapping.
+- **Technologies Used:** Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter Notebook.
+- **Notebooks & Reports:**
+  - `netflix.ipynb`: Full EDA notebook featuring missing value imputation, date/time feature extraction, distribution charts, and country coordinate mapping (with preserved execution outputs).
+- **Datasets:**
+  - `netflix_titles.csv` / `datasets/netflix_titles.csv` (8,807 titles, 12 features).
+
+### 6. [glossaries](./glossaries)
 - **Description:** Official reference glossaries from Google's professional certificates (Google Data Analytics, Google Advanced Data Analytics, and Google AI Essentials), categorized by program and course milestone with specific, descriptive filenames.
 - **Programs Covered:**
   - `Google_Advanced_Data_Analytics/`: Complete certificate master glossary and individual glossaries for Courses 1, 2, and 7.
@@ -108,6 +116,12 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 │   └── datasets/
 │       ├── README.md
 │       └── cyclistic_sample.csv
+├── 05_Netflix_Movies_and_TV_Shows_EDA/
+│   ├── netflix.ipynb
+│   ├── netflix_titles.csv
+│   ├── README.md
+│   └── datasets/
+│       └── netflix_titles.csv
 └── glossaries/
     ├── README.md
     ├── Google_Advanced_Data_Analytics/
