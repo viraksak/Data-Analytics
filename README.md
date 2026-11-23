@@ -9,9 +9,10 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 ### 1. [01_Automatidata_NYC_Taxi_Trip_Analysis](./01_Automatidata_NYC_Taxi_Trip_Analysis)
 - **Description:** Exploratory data analysis, statistical inspection, and fare/distance modeling for New York City Taxi and Limousine Commission (TLC) trip records to optimize operational insights and revenue understanding for Automatidata.
 - **Technologies Used:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
-- **Notebooks:**
+- **Notebooks & Reports:**
   - `Activity_Course 2 Automatidata project lab.ipynb`: Stage 1 — Data exploration, summary statistics, and data cleaning.
   - `Activity_Course 3 Automatidata project lab.ipynb`: Stage 2 — Comprehensive Exploratory Data Analysis (EDA), distribution visualization (boxplots, histograms, scatter plots), trip duration analysis, and payment type breakdowns with preserved outputs.
+  - `reports/Automatidata_Course_2_Executive_Summary.pptx`: Official stakeholder executive summary presentation.
 - **Datasets:**
   - `datasets/2017_Yellow_Taxi_Trip_Data.csv` (22,699 records, 18 columns). Public domain open dataset from NYC TLC.
 
@@ -28,9 +29,10 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 ### 3. [03_Waze_User_Churn_Analysis](./03_Waze_User_Churn_Analysis)
 - **Description:** User churn analysis and behavioral segmentation for Waze, analyzing driver retention, trip frequency, driving days, and device platforms (iPhone vs. Android) through exploratory data analysis and visual storytelling.
 - **Technologies Used:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
-- **Notebooks:**
+- **Notebooks & Reports:**
   - `Activity_Course 2 Waze project lab.ipynb`: Stage 1 — Exploratory analysis comparing churned vs. retained users, handling missing values in labels, analyzing driving patterns per day, and evaluating mobile platform retention rates (16/16 cells fully executed).
   - `Activity_Course 3 Waze project lab.ipynb`: Stage 2 — Comprehensive Exploratory Data Analysis (EDA), distribution visualization (boxplots and histograms for sessions, drives, km, duration, driving days, and activity days), user churn proportions, and outlier handling (42/42 cells fully executed).
+  - `reports/Waze_Course_2_Executive_Summary.pptx`: Official stakeholder executive presentation on user churn findings.
 - **Datasets & Assets:**
   - `datasets/waze_dataset.csv` (14,999 records, 13 columns).
   - `images/`: PACE workflow diagrams and process assets.
@@ -54,7 +56,23 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 - **Datasets:**
   - `netflix_titles.csv` / `datasets/netflix_titles.csv` (8,807 titles, 12 features).
 
-### 6. [glossaries](./glossaries)
+### 6. [guides](./guides)
+- **Description:** Practical guided instructional notebooks and reference workflows for data preparation and exploratory data analysis.
+- **Notebooks:**
+  - `Dealing_with_Missing_Data_in_Python.ipynb`: Google's complete 137-cell guided walkthrough on identifying missing data mechanisms (`MCAR`, `MAR`, `MNAR`), distribution visualization, and imputation strategies (with 43 preserved execution outputs).
+
+### 7. [course_materials](./course_materials)
+- **Description:** Technical solutions, framework templates, and study references from Google's analytics curriculum.
+- **Core Materials:**
+  - `Intro_to_BigQuery_Solutions.docx`: Official SQL query solutions for the London Bicycles public dataset lab.
+  - `Reference_Guide_How_to_Handle_Outliers.docx`: Best practices for outlier evaluation and treatment.
+  - `Your_Intermediate_Guide_to_SQL.pdf`: Reference guide for joins, aggregates, and subqueries.
+  - `How_to_Choose_a_Data_Visualization.pdf` & `What_Makes_a_Good_Infoviz.pdf`: Visual design and charting frameworks.
+  - `Course_1_PACE_Strategy_Document_Template.docx` & `Course_2_PACE_Strategy_Document_Template.docx`: Official project strategy documents.
+  - `Activity_Template_RACI_Matrix.docx`: Project stakeholder and team responsibility matrix template.
+  - Case study briefs for Bellabeat and custom project tracks.
+
+### 8. [glossaries](./glossaries)
 - **Description:** Official reference glossaries from Google's professional certificates (Google Data Analytics, Google Advanced Data Analytics, and Google AI Essentials), categorized by program and course milestone with specific, descriptive filenames.
 - **Programs Covered:**
   - `Google_Advanced_Data_Analytics/`: Complete certificate master glossary and individual glossaries for Courses 1, 2, and 7.
@@ -73,6 +91,8 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 │   ├── Activity_Course 2 Automatidata project lab.ipynb
 │   ├── Activity_Course 3 Automatidata project lab.ipynb
 │   ├── 2017_Yellow_Taxi_Trip_Data.csv
+│   ├── reports/
+│   │   └── Automatidata_Course_2_Executive_Summary.pptx
 │   └── datasets/
 │       └── 2017_Yellow_Taxi_Trip_Data.csv
 ├── 02_TikTok_Claims_Classification/
@@ -91,6 +111,8 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 │   ├── Activity_Course 2 Waze project lab.ipynb
 │   ├── Activity_Course 3 Waze project lab.ipynb
 │   ├── waze_dataset.csv
+│   ├── reports/
+│   │   └── Waze_Course_2_Executive_Summary.pptx
 │   ├── images/
 │   │   ├── Plan.png
 │   │   ├── Analyze.png
@@ -122,6 +144,28 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 │   ├── README.md
 │   └── datasets/
 │       └── netflix_titles.csv
+├── guides/
+│   ├── README.md
+│   └── Dealing_with_Missing_Data_in_Python.ipynb
+├── course_materials/
+│   ├── README.md
+│   ├── Intro_to_BigQuery_Solutions.docx
+│   ├── Reference_Guide_How_to_Handle_Outliers.docx
+│   ├── Your_Intermediate_Guide_to_SQL.pdf
+│   ├── How_to_Choose_a_Data_Visualization.pdf
+│   ├── What_Makes_a_Good_Infoviz.pdf
+│   ├── Sharing_Data_Findings_in_Presentations_Tips_and_Tricks.pdf
+│   ├── Course_1_PACE_Strategy_Document_Template.docx
+│   ├── Course_2_PACE_Strategy_Document_Template.docx
+│   ├── Activity_Template_RACI_Matrix.docx
+│   ├── Data_Journal_Entry_Templates.docx
+│   ├── Tool_Evaluation_Notes.docx
+│   ├── Card_Game_and_Presentation_Notes.docx
+│   ├── Junior_Data_Analyst_Job_Application.docx
+│   ├── Demystifying_Value_Presentation.pptx
+│   ├── Scope_of_Work_Exemplar.pdf
+│   ├── Case_Study_2_Bellabeat_Wellness_Company.pdf
+│   └── Case_Study_3_Follow_Your_Own_Path.pdf
 └── glossaries/
     ├── README.md
     ├── Google_Advanced_Data_Analytics/
