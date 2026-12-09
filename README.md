@@ -56,12 +56,23 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 - **Datasets:**
   - `netflix_titles.csv` / `datasets/netflix_titles.csv` (8,807 titles, 12 features).
 
-### 6. [guides](./guides)
-- **Description:** Practical guided instructional notebooks and reference workflows for data preparation and exploratory data analysis.
+### 6. [06_EPA_Air_Quality_Statistical_Analysis](./06_EPA_Air_Quality_Statistical_Analysis)
+- **Description:** Statistical analysis of U.S. Environmental Protection Agency (EPA) Air Quality Index (AQI) records from Google Advanced Data Analytics Course 4 (*The Power of Statistics*), covering descriptive statistics, normal distribution modeling, empirical rule validation, and z-score outlier detection.
+- **Technologies Used:** Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn, Jupyter Notebook.
+- **Notebooks:**
+  - `Activity_Explore descriptive statistics.ipynb` & `Exemplar_Explore descriptive statistics.ipynb`: Summary statistics and regional AQI comparison (with preserved outputs).
+  - `Activity_Explore probability distributions.ipynb` & `Exemplar_Explore probability distributions.ipynb`: Normal distribution modeling on `aqi_log`, empirical rule checks (68–95–99.7), and z-score outlier detection (with preserved outputs).
+- **Datasets:**
+  - `datasets/c4_epa_air_quality.csv` (260 records, 10 columns) and `datasets/modified_c4_epa_air_quality.csv` (260 records, 8 columns).
+
+### 7. [guides](./guides)
+- **Description:** Practical guided instructional notebooks and reference workflows for data preparation, descriptive statistics, and probability distributions in Python.
 - **Notebooks:**
   - `Dealing_with_Missing_Data_in_Python.ipynb`: Google's complete 137-cell guided walkthrough on identifying missing data mechanisms (`MCAR`, `MAR`, `MNAR`), distribution visualization, and imputation strategies (with 43 preserved execution outputs).
+  - `Compute_Descriptive_Statistics_with_Python.ipynb`: Guided walkthrough on computing descriptive statistics using district-level literacy data (`education_districtwise.csv`).
+  - `Work_with_Probability_Distributions_in_Python.ipynb`: Guided walkthrough on normal distribution modeling, empirical rule checks, and z-score outlier detection using `education_districtwise.csv`.
 
-### 7. [course_materials](./course_materials)
+### 8. [course_materials](./course_materials)
 - **Description:** Technical solutions, framework templates, and study references from Google's analytics curriculum.
 - **Core Materials:**
   - `Intro_to_BigQuery_Solutions.docx`: Official SQL query solutions for the London Bicycles public dataset lab.
@@ -72,7 +83,7 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
   - `Activity_Template_RACI_Matrix.docx`: Project stakeholder and team responsibility matrix template.
   - Case study briefs for Bellabeat and custom project tracks.
 
-### 8. [glossaries](./glossaries)
+### 9. [glossaries](./glossaries)
 - **Description:** Official reference glossaries from Google's professional certificates (Google Data Analytics, Google Advanced Data Analytics, and Google AI Essentials), categorized by program and course milestone with specific, descriptive filenames.
 - **Programs Covered:**
   - `Google_Advanced_Data_Analytics/`: Complete certificate master glossary and individual glossaries for Courses 1, 2, and 7.
@@ -144,9 +155,25 @@ A curated collection of completed Data Analytics and Exploratory Data Analysis (
 │   ├── README.md
 │   └── datasets/
 │       └── netflix_titles.csv
+├── 06_EPA_Air_Quality_Statistical_Analysis/
+│   ├── Activity_Explore descriptive statistics.ipynb
+│   ├── Exemplar_Explore descriptive statistics.ipynb
+│   ├── Activity_Explore probability distributions.ipynb
+│   ├── Exemplar_Explore probability distributions.ipynb
+│   ├── c4_epa_air_quality.csv
+│   ├── modified_c4_epa_air_quality.csv
+│   ├── README.md
+│   └── datasets/
+│       ├── c4_epa_air_quality.csv
+│       └── modified_c4_epa_air_quality.csv
 ├── guides/
 │   ├── README.md
-│   └── Dealing_with_Missing_Data_in_Python.ipynb
+│   ├── Dealing_with_Missing_Data_in_Python.ipynb
+│   ├── Compute_Descriptive_Statistics_with_Python.ipynb
+│   ├── Work_with_Probability_Distributions_in_Python.ipynb
+│   ├── education_districtwise.csv
+│   └── datasets/
+│       └── education_districtwise.csv
 ├── course_materials/
 │   ├── README.md
 │   ├── Intro_to_BigQuery_Solutions.docx
